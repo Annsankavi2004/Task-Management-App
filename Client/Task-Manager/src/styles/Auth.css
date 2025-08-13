@@ -1,0 +1,119 @@
+
+.auth-container{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns: 1fr 520px;  
+  background:#ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.auth-left{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:56px 36px;
+  border-right:1px solid #b9aed9;     
+}
+
+.center-text h1{
+  margin:0;
+  text-align:center;
+  color:white;                      
+  font-weight:800;
+  letter-spacing:.02em;
+  font-size:64px;
+  line-height:1.05;
+}
+
+.auth-right{
+  padding:56px 44px;
+}
+
+.auth-right h2{
+  margin:0 0 20px 0;
+  color:#7E6AAE;
+  font-weight:700;
+  font-size:30px;
+}
+
+
+.auth-form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  max-width: 440px;
+}
+
+.auth-form label{
+  font-size:11px;
+  letter-spacing:.14em;
+  color:#b9aed9;                      
+  text-transform:uppercase;
+}
+
+.auth-form input{
+  height:44px;
+  border-radius:8px;
+  border:1px solid #cfc6e6;
+  padding:0 12px;
+  background:#7865a9;                
+  color:#f6f2ff;
+  font-size:14px;
+  outline:none;
+}
+
+.auth-form input::placeholder{ color:#efe8ff; }
+
+
+.signup-btn{
+  margin-top:8px;
+  height:36px;
+  border:none;
+  border-radius:8px;
+  padding:0 28px;
+  background:#f5b6b6;               
+  color:#743d3d;
+  font-weight:700;
+  text-transform:lowercase;
+  box-shadow:0 10px 18px rgba(245,182,182,.35);
+  cursor:pointer;
+}
+
+.switch-auth{
+  margin-top:10px;
+  font-size:14px;
+  color:#6f6788;
+}
+.switch-auth a{
+  color:#7E6AAE;
+  text-decoration:none;
+}
+
+
+@media (max-width:1024px){
+  .auth-container{
+    grid-template-columns: 1fr;      
+  }
+  .auth-left{
+    display:none;                      
+    border-right:none;
+  }
+  .auth-right{
+    padding:36px 24px;
+  }
+  .auth-form{ max-width: 100%; }
+}
+.logo-container {
+  position: absolute;     
+  top: 20px;               
+  left: 20px;              
+  display: flex;
+  gap: 10px;               
+  align-items: center;
+}
+
+.auth-logo {
+  height: 50px;           
+  width: auto;
+  object-fit: contain;
+}
